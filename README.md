@@ -1,4 +1,4 @@
-<!-- SYSTEMS ATLAS / animated capability portfolio -->
+<!-- SYSTEMS ATLAS / Grand Line edition -->
 
 <div align="center">
 
@@ -6,109 +6,89 @@
 
 ### Systems engineering · AI infrastructure · Product engineering
 
-I design and build software that connects intelligent workflows, real products, devices, and the operations around them.
+I build software that connects intelligent workflows, applications, and devices.
 
-<img src="assets/capability-atlas-v2.svg" alt="Animated capability atlas showing six areas: AI and agent systems, product engineering, automation and integration, device and edge systems, data and optimization, and security and reliability. Public builds, private prototypes, and research concepts are labelled separately." width="100%" />
+<img src="assets/grand-line-atlas.svg" width="100%" alt="Original animated nautical portfolio artwork: a straw-hat-shaped sun, ship, compass, and chart route over a deep ocean. Grand Line edition." />
 
-**AI systems · Full-stack applications · Automation · Device integration · Decision systems**
+**AI systems · Full-stack products · Automation · Device integration · Decision systems**
 
 </div>
 
 ---
 
-## What I can build
+## The work
 
-**AI and agent systems**  
-Context and memory layers, model/tool routing, MCP integrations, scoped agent workflows, and execution controls.  
-<sub>Evidence: private architectures and prototypes — NEXUS PRIME / APEX / NEXUS PROOF.</sub>
+I work across the layers: model and tool orchestration, product software, device interfaces, and the reliability controls that connect them.
 
-**Full-stack products**  
-Web and mobile applications, APIs, databases, POS, inventory, and operational workflows.  
-<sub>Evidence: public build — [LuckyStorePOS](https://github.com/saaedimam/luckystorePOS).</sub>
+<img src="assets/capability-atlas-v2.svg" width="100%" alt="Animated capability atlas: AI and agent systems, product engineering, automation, device integration, data optimization, and security and reliability. Evidence states are labelled." />
 
-**Automation and integrations**  
-Browser workflows, API connections, tool interfaces, and repeatable multi-step processes.  
-<sub>Evidence: private tooling and integration work; not presented as a released automation product.</sub>
+## Featured project — BRAVIA NEXUS PRIME
 
-**Device and edge systems**  
-macOS utilities, Android/TV control, ADB, screen mirroring, Linux environments, and device-facing workflows.  
-<sub>Evidence: public build — [BraviaHUD](https://github.com/saaedimam/BraviaHud).</sub>
+**One Piece / ANIME EDITION · Custom Android TV launcher**
 
-**Data and decision systems**  
-Probabilistic forecasting, scenario analysis, historical replay, and constrained optimization.  
-<sub>Evidence: public build — [FPL Skill](https://github.com/saaedimam/fpl-skill).</sub>
+A nautical, anime-inspired launcher concept for Sony BRAVIA: a TV home screen with a focused app dock and device-control entry points.
 
-**Security and reliability**  
-Least-privilege boundaries, fail-closed execution, typed contracts, audit evidence, tests, and recovery design.  
-<sub>Evidence: engineering patterns across private prototypes and the public FPL Skill execution boundary.</sub>
+<img src="assets/bravia-grand-line-concept.svg" width="100%" alt="Illustrative concept of the BRAVIA NEXUS PRIME One Piece edition launcher. This is concept art, not a screenshot from the television." />
+
+**Built in the current debug project**
+- Native Android TV launcher structure using Leanback; HOME intent is present.
+- Custom Canvas UI with BRAVIA / NEXUS PRIME / ANIME EDITION identity, navigation header, left rail, and featured area.
+- Seven app slots in order: Netflix, YouTube, Disney+, Crunchyroll, Prime Video, VLC, Spotify. PackageManager checks availability before launch.
+- D-pad focus transitions are implemented in source.
+- Bottom utility strip for Inputs, Network, Display, and Power/Sleep.
+
+**Verification boundary**
+- Local debug build and lint completed; one existing vector-raster warning.
+- Unit tests are not defined; the test task reported NO-SOURCE.
+- Physical remote navigation, overscan/clipping, and final visual comparison remain unverified.
+- The installed TV APK was not byte-identical to the latest local build in the saved comparison. No release-ready claim.
+
+[Related public project: BraviaHUD — macOS BRAVIA control and integration tools](https://github.com/saaedimam/BraviaHud)
 
 ## Selected public work
 
 ### [LuckyStorePOS](https://github.com/saaedimam/luckystorePOS) — Retail software
-
-A point-of-sale and inventory system shaped around day-to-day retail operations.
-
-- Flutter mobile app with local SQLite/Drift storage and background sync.
-- React, TypeScript and Vite web administration.
-- Supabase/PostgreSQL services, payment workflows, barcode and label operations.
+Point-of-sale and inventory software with a Flutter mobile app, local SQLite/Drift storage, background sync, React/TypeScript web administration, and Supabase/PostgreSQL services.
 
 ### [BraviaHUD](https://github.com/saaedimam/BraviaHud) — Device integration
-
-A macOS menu-bar utility for Sony BRAVIA Android TVs.
-
-- Remote control through ADB and Sony IRCC.
-- TV-to-Mac mirroring with scrcpy; Mac-to-TV video through FFmpeg HLS.
-- File transfer, keyboard passthrough, and clipboard workflows.
+A macOS menu-bar utility for Sony BRAVIA Android TVs: ADB and IRCC remote control, screen mirroring, file transfer, keyboard passthrough, and clipboard workflows.
 
 ### [FPL Skill](https://github.com/saaedimam/fpl-skill) — Decision support
-
-A read-oriented Python toolkit for Fantasy Premier League analysis.
-
-- Player-point probability distributions and forecast analysis.
-- Constraint-based squad optimization with MILP/CBC.
-- Historical replay and calibration workflows.
-- Account writes are intentionally refused before transmission; prediction quality still requires out-of-sample validation.
+A read-oriented Python toolkit for FPL analysis, player-point probability distributions, constrained squad optimization, historical replay, and calibration. Account writes fail closed before transmission.
 
 ## Private systems and prototypes
 
-**NEXUS PRIME / APEX** — A private operating and execution architecture for durable context, bounded capabilities, explicit approvals, evidence, verification, and recovery.
+**NEXUS PRIME / APEX** — Private operating and execution architecture for durable context, bounded capabilities, approvals, evidence, verification, and recovery.
 
 **OmniRoute** — MCP gateway and model-routing environment.
 
-**NEXUS PROOF** — An MVP prototype for signed action authorization and evidence at the execution boundary. Production trust-provider integrations are separate work.
-
-These are private engineering systems and prototypes, not claims of fully shipped commercial platforms.
-
-## How I work
-
-I move from problem definition to explicit boundaries, implementation, integration, and verification. A feature is not complete just because the happy path works.
-
-<img src="assets/engineering-loop-v2.svg" alt="Animated engineering loop: understand, model, build, integrate, verify, and improve." width="100%" />
+**NEXUS PROOF** — MVP prototype for signed action authorization and evidence at the execution boundary; production trust integrations remain separate work.
 
 ## Research and product concepts
 
 | Area | Focus | Stage |
 |---|---|---|
-| **IORI AI Pocket Lab** | Local-first mobile AI, Android control plane, rootless Linux, and modular hardware | Blueprint / proposed phases |
-| **PAKKA** | Transaction trust, escrow workflows, evidence, disputes, and settlement architecture | Discovery / regulatory validation |
-| **StitchOS / TextileTrack** | Garment-factory software, IoT workflows, and textile traceability | Product concepts |
-| **Procurement intelligence** | Spend categorization, supplier analysis, and tender research | Research / tooling |
+| **IORI AI Pocket Lab** | Local-first mobile AI, Android control plane, rootless Linux, modular hardware | Blueprint / proposed phases |
+| **PAKKA** | Transaction trust, escrow workflows, evidence, disputes, settlement architecture | Discovery / regulatory validation |
+| **StitchOS / TextileTrack** | Garment-factory software, IoT workflows, textile traceability | Product concepts |
+| **Procurement intelligence** | Spend categorization, supplier analysis, tender research | Research / tooling |
 
-## Tools I work with
+## Engineering practice
 
-**Languages:** TypeScript · Python · Dart · Swift · SQL · Rust concepts  
-**Application:** React · Next.js · Flutter · FastAPI · Node.js  
-**Data & infrastructure:** PostgreSQL · Supabase · SQLite · Docker · GitHub Actions  
-**Integration & devices:** MCP · REST APIs · browser automation · macOS · Android · ADB · scrcpy · Linux
+Understand the problem → model boundaries and data → build small components → integrate → verify → improve.
+
+<img src="assets/engineering-loop-v2.svg" width="100%" alt="Animated engineering loop: understand, model, build, integrate, verify, improve." />
+
+**Tools:** TypeScript · Python · Dart · Swift · SQL · React · Next.js · Flutter · FastAPI · PostgreSQL · Supabase · SQLite · Docker · MCP · ADB · scrcpy · Linux
 
 ---
 
 <div align="center">
 
-**Build deliberately. Connect the layers. Verify the result.**
+**Find the route. Build the system. Verify the voyage.**
 
 [GitHub](https://github.com/saaedimam)
 
-<sub>PUBLIC BUILDS · PRIVATE ENGINEERING · OPEN RESEARCH — EACH LABELLED BY ITS ACTUAL STAGE</sub>
+<sub>PUBLIC BUILDS · PRIVATE ENGINEERING · RESEARCH — STAGES KEPT DISTINCT</sub>
 
 </div>
