@@ -1,70 +1,44 @@
-# Saaed Imam
+<!-- profile header -->
+<p align="center">
+  <img src="assets/profile-header.png" alt="Saaed Imam — systems engineer, systems builder, applied AI" width="100%" />
+</p>
 
-### AI Systems Engineer | Agentic AI | LLM Infrastructure
+<h1 align="center">Saaed Imam</h1>
+<p align="center">
+  <strong>Software Engineer · Systems Builder · Applied AI</strong><br />
+  Build · Automate · Integrate · Operate
+</p>
 
-I design and build AI-powered systems that connect language models, software infrastructure, and real-world workflows.
+I build practical software systems that solve real operational and engineering problems — from retail workflows and device tooling to AI-assisted automation.
 
-Focus: agent orchestration, model integration, reliable execution, and production-oriented AI — with clear evidence over hype.
+## Focus areas
+
+- Full-stack application development
+- Retail and operational systems
+- Embedded and device tooling
+- Applied AI and workflow automation
+- System design, reliability, and integration
+
+## Selected projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [LuckyStorePOS](https://github.com/saaedimam/luckystorePOS) | Retail point-of-sale and inventory workflows for a multi-platform setup | TypeScript, React, Flutter, Supabase |
+| [BraviaHUD](https://github.com/saaedimam/BraviaHud) | macOS menu-bar tooling for Sony BRAVIA Android TV control and device workflows | Swift, ADB, scrcpy |
+| [FPL Skill](https://github.com/saaedimam/fpl-skill) | Read-oriented Fantasy Premier League analysis, forecasting, and optimization | Python |
+
+## Core stack
+
+`TypeScript` · `Python` · `Dart` · `Swift` · `React` · `Next.js` · `Flutter`  
+`FastAPI` · `PostgreSQL` · `Supabase` · `Docker` · `GitHub Actions` · `Linux`
+
+## Engineering principles
+
+**Correctness** · **Security** · **Determinism** · **Maintainability** · **Performance**
 
 ---
 
-## Engineering Focus
-
-- Agentic AI and multi-agent orchestration
-- LLM inference, routing, fallbacks, and provider abstraction
-- Tool calling, MCP integrations, and workflow automation
-- Secure API design and backend infrastructure
-- Local and cloud AI deployment (NVIDIA NIM · OpenRouter · open models)
-- Defensive security engineering (least privilege, secrets, reversible change)
-
-## Portfolio — Selected Systems
-
-Full portfolio: [ai-systems-portfolio.netlify.app](https://ai-systems-portfolio.netlify.app)
-
-### StitchOS
-**Role:** Co-founder · IoT · QR traceability for apparel manufacturing
-<!-- Placeholder: specific technical contributions -->
-<!-- Placeholder: status and verified outcomes (only add verified results) -->
-
-### TextileTrack
-**Role:** Co-founder · RFID asset tracking for textiles
-<!-- Placeholder: specific technical contributions -->
-<!-- Placeholder: status and verified outcomes (only add verified results) -->
-
-### AI Agent Infrastructure
-**Role:** Co-founder · Agent orchestration and model routing
-Public work in this area: [jervis](https://github.com/saaedimam/jervis) — local-first runtime and context operating system for AI agents.
-<!-- Placeholder: problem addressed and specific technical contributions -->
-<!-- Placeholder: status and verified outcomes -->
-
-### [LuckyStorePOS](https://github.com/saaedimam/luckystorePOS)
-**Role:** Co-founder · Retail POS / grocery ops — TypeScript admin, Flutter mobile, Supabase
-<!-- Placeholder: problem addressed and specific technical contributions -->
-<!-- Placeholder: status and verified outcomes -->
-
-### Other public work
-- [wrlds-ai-integration-5879](https://github.com/saaedimam/wrlds-ai-integration-5879) — Production-oriented LLM app integration — routing, UI, and API wiring.
-
-## Technology Stack
-
-`Python` · `TypeScript` · `Go` · `FastAPI` · `Next.js` · `PostgreSQL` · `Supabase`  
-`Docker` · `Flutter` · `GitHub Actions` · `MCP` · `NVIDIA NIM` · `OpenRouter`
-
-## Engineering Principles
-
-Reliability over hype.  
-Reproducibility over screenshots.  
-Working systems over demos.  
-Evidence before “done.”
-
-## Activity
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=saaedimam&show_icons=true&theme=transparent&hide_border=true" height="165" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saaedimam&layout=compact&theme=transparent&hide_border=true" height="165" alt="Top languages" />
+<p align="center">
+  <a href="https://github.com/saaedimam">GitHub</a> ·
+  <a href="https://saaedimam.vercel.app">Website</a>
 </p>
-
-## Connect
-
-- GitHub: [github.com/saaedimam](https://github.com/saaedimam)
-- Site: [saaedimam.vercel.app](https://saaedimam.vercel.app)
