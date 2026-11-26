@@ -8,7 +8,7 @@
 
 I build software that connects intelligent workflows, applications, and devices.
 
-<img src="assets/grand-line-atlas.svg" width="100%" alt="Original Grand Line-inspired nautical illustration: a ship follows a charted route across a deep ocean toward a compass. The banner reads Chart a course. Build the vessel." />
+<img src="assets/profile-header.png" width="100%" alt="Cinematic One Piece-inspired personal header with the Straw Hat Jolly Roger, sunset ocean, ship, and systems-engineering identity." />
 
 **AI systems / Product engineering / Automation / Device integration / Decision systems**
 

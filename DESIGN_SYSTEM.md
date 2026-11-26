@@ -332,13 +332,13 @@ The README remains Systems Atlas, not the BRAVIA launcher UI.
 
 | Asset | Role | System |
 |---|---|---|
-| `assets/grand-line-atlas.svg` | Profile hero | Systems Atlas / editorial |
+| `assets/profile-header.png` | Profile hero | One Piece-inspired personal header; user-provided image |
 | `assets/systems-atlas.svg` | System topology | Systems Atlas / editorial |
 | `assets/capability-atlas-v2.svg` | Capability map | Systems Atlas / editorial |
 | `assets/engineering-loop-v2.svg` | Engineering workflow | Systems Atlas / editorial |
 | `assets/visual-system-board.svg` | Portfolio token specimen | Systems Atlas / editorial |
 | `assets/DCA33BAE-37BB-40AB-98E4-9E89AA62F0A0.png` | User-provided launcher concept image | BRAVIA launcher theme; concept only |
-| `assets/profile-header.svg` | Legacy profile art | Legacy; do not use in active README |
+
 | `assets/DCA33BAE-37BB-40AB-98E4-9E89AA62F0A0.png` | Uploaded visual asset | Public repository image; concept art, not a device screenshot |
 
 Asset rules:
