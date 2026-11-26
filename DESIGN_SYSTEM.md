@@ -300,7 +300,7 @@ Motion intensity: **low-to-moderate, interaction-led**.
 
 ### IP and provenance
 
-The Library reference is a user-supplied visual reference, not a license to redistribute its embedded franchise artwork. For public README assets or a distributable launcher:
+The uploaded launcher image is user-provided concept art and is now included in the public repository. Its inclusion does not establish copyright or trademark permission. For further public README assets or a distributable launcher:
 - use original nautical/anime-inspired artwork or artwork the user has rights to use;
 - do not reproduce One Piece character likenesses, official insignia, manga panels, or the Thousand Sunny design without appropriate rights;
 - avoid presenting the concept as official Sony or franchise work;
@@ -337,9 +337,9 @@ The README remains Systems Atlas, not the BRAVIA launcher UI.
 | `assets/capability-atlas-v2.svg` | Capability map | Systems Atlas / editorial |
 | `assets/engineering-loop-v2.svg` | Engineering workflow | Systems Atlas / editorial |
 | `assets/visual-system-board.svg` | Portfolio token specimen | Systems Atlas / editorial |
-| `assets/bravia-grand-line-concept.svg` | Launcher concept plate | BRAVIA launcher theme; concept only |
+| `assets/DCA33BAE-37BB-40AB-98E4-9E89AA62F0A0.png` | User-provided launcher concept image | BRAVIA launcher theme; concept only |
 | `assets/profile-header.svg` | Legacy profile art | Legacy; do not use in active README |
-| Library: `Bravia Nexus Prime Anime Dashboard.png` | Visual reference | Reference only; not a public repo asset |
+| `assets/DCA33BAE-37BB-40AB-98E4-9E89AA62F0A0.png` | Uploaded visual asset | Public repository image; concept art, not a device screenshot |
 
 Asset rules:
 - Lowercase kebab-case filenames; preserve existing filenames unless an intentional migration is approved.
