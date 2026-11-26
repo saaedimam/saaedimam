@@ -1,139 +1,162 @@
+<!-- SYSTEMS ATLAS | GitHub-native portfolio -->
+
 <div align="center">
 
 # Saaed Imam
 
-**Systems Engineer · AI Infrastructure · Product Engineering**
+### I build systems that make other systems work.
 
-I build practical software where applications, devices, and intelligent automation meet.
+**AI infrastructure · Software systems · Device engineering · Applied research**
 
-<sub>Designing systems with clear boundaries, measurable behavior, and safe failure modes.</sub>
+A portfolio across the stack: from agent execution and memory to retail operations, device interfaces, and decision systems.
 
 <br/>
 
-<a href="#featured-work">FEATURED WORK</a> &nbsp;·&nbsp;
-<a href="#systems-in-progress">SYSTEMS IN PROGRESS</a> &nbsp;·&nbsp;
-<a href="#engineering-practice">ENGINEERING PRACTICE</a>
+<a href="#the-atlas">THE ATLAS</a> &nbsp;·&nbsp;
+<a href="#public-work">PUBLIC WORK</a> &nbsp;·&nbsp;
+<a href="#systems-lab">SYSTEMS LAB</a> &nbsp;·&nbsp;
+<a href="#research-frontier">RESEARCH FRONTIER</a>
+
+<br/><br/>
+
+<img src="assets/systems-atlas.svg" alt="Systems Atlas: intelligence and memory feed orchestration, applications, and device interfaces, supported by operational foundations. This map describes related engineering disciplines, not a claim that every component is a released product." width="100%" />
 
 </div>
 
 ---
 
-## Featured work
+## The atlas
 
-<table>
-<tr>
-<td width="33%" valign="top">
+I’m interested in the boundaries where complexity accumulates: where a model meets a tool, where software meets a physical device, where a transaction meets a ledger, and where an operational workflow meets unreliable infrastructure.
 
-**01 / RETAIL SYSTEMS**
+My work follows those boundaries across five connected layers.
+
+| Layer | The engineering question | Examples |
+|---|---|---|
+| **01 — Intelligence** | How does a system retain context, reason, and make a decision? | Agent memory, retrieval, forecasting |
+| **02 — Orchestration** | How does intent become a bounded, verifiable action? | MCP, tool routing, authorization, execution control |
+| **03 — Applications** | How does software represent real work and state? | POS, inventory, workflow systems |
+| **04 — Interfaces** | How does software interact with devices and environments? | macOS tools, Android / BRAVIA, browser automation |
+| **05 — Operations** | How does the whole thing remain safe and useful in production? | Reconciliation, observability, reliability, recovery |
+
+The layers are connected, not isolated specialties. A reliable product depends on all of them.
+
+## Public work
+
+These repositories are publicly inspectable. Descriptions are grounded in their current repository documentation.
 
 ### [LuckyStorePOS ↗](https://github.com/saaedimam/luckystorePOS)
 
-Point-of-sale and inventory software built around real store operations.
+**Retail operations, expressed as software.**
 
-- Sales and inventory workflows
-- Offline-capable mobile experience
-- Web administration
+An open-source point-of-sale system for retail shops in Bangladesh, designed around offline use, bilingual workflows, barcode and label printing, payment flows, and inventory operations.
 
-<sub>React · TypeScript · Flutter · Supabase</sub>
+- **Mobile POS:** Flutter, Drift / SQLite, background synchronization.
+- **Web administration:** React, TypeScript, Vite.
+- **Data and services:** Supabase and PostgreSQL.
+- **Focus:** counter operations and inventory that remain useful when connectivity is unreliable.
 
-</td>
-<td width="33%" valign="top">
-
-**02 / DEVICE TOOLING**
+<sub>PUBLIC REPOSITORY · APACHE-2.0</sub>
 
 ### [BraviaHUD ↗](https://github.com/saaedimam/BraviaHud)
 
-A macOS menu-bar utility for working with Sony BRAVIA Android TVs.
+**A device interface beyond the screen.**
 
-- Device control and ADB integration
-- Screen-mirroring workflows
-- Practical device utilities
+A macOS menu-bar utility for Sony BRAVIA Android TVs, bringing remote control and device workflows into a desktop interface.
 
-<sub>Swift · ADB · scrcpy</sub>
+- Remote control through ADB and Sony IRCC.
+- TV-to-Mac screen mirroring through scrcpy.
+- Mac-to-TV video workflow using FFmpeg HLS.
+- File transfer, keyboard passthrough, and clipboard support.
 
-</td>
-<td width="33%" valign="top">
-
-**03 / DECISION SUPPORT**
+<sub>PUBLIC REPOSITORY · MIT</sub>
 
 ### [FPL Skill ↗](https://github.com/saaedimam/fpl-skill)
 
-A read-oriented Fantasy Premier League analysis and decision-support toolkit.
+**Decision support under uncertainty.**
 
-- Forecasting and squad optimization
-- Constraint-based recommendations
-- Read-only account boundary
+A read-oriented Fantasy Premier League toolkit for probabilistic forecasting, transfer analysis, squad optimization, and decision calibration.
 
-<sub>Python · Optimization · CI</sub>
+- Player-point distributions and expected-value analysis.
+- Constraint-based squad optimization using MILP / CBC.
+- Historical replay and forecast-calibration workflows.
+- Account writes are deliberately refused before transmission.
 
-</td>
-</tr>
-</table>
+<sub>PUBLIC REPOSITORY · MIT · PROJECT README IDENTIFIES VERSION 2.1.0-RC1</sub>
 
-## Systems in progress
+## Systems lab
 
-A selection of work spanning implementation, architecture, and research. **Not every item is a released product.**
+Work on infrastructure, tools, and reusable engineering patterns. Some systems are internal or documented in the private workspace; this section describes their purpose without exposing implementation secrets.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### Agent systems and execution infrastructure
 
-### AI & agent infrastructure
+**NEXUS PRIME / APEX**  
+A private operating and execution architecture centered on durable context, explicit scope, bounded capabilities, evidence, verification, and recovery. This is a working architecture and documented protocol—not a claim of a fully autonomous production platform.
 
-Agent orchestration, MCP tool interfaces, routing, memory, and execution boundaries across NEXUS PRIME, APEX, NOVA, and related experiments.
+**OmniRoute**  
+An MCP gateway and model-routing environment. The Notion Brain records a deployed 3.8.52 runtime and a verified defensive authorization patch as of 15 November 2026. That is a deployment snapshot, not a perpetual uptime guarantee.
 
-### Developer infrastructure
+**NEXUS PROOF**  
+A prototype for portable action authorization at the execution boundary. The project documentation describes an MVP with signed action passports and an evidence chain; real production trust-provider integrations remain separate gates.
 
-Browser automation and harnesses, workflow workers, and integration tooling intended to make complex development tasks more repeatable.
+**Jervis**  
+A local-first runtime and context operating-system project for AI agents. The repository is private, so this is a portfolio-level description rather than a public code link.
 
-### Local & device systems
+### Developer tooling and workflow systems
 
-Local-AI experiments, Rust runtime concepts, macOS utilities, and Android/BRAVIA platform research.
+**Browser automation and harness experiments**  
+Research and integration work around controlled browser sessions, typed browser interactions, and reliable web automation.
 
-</td>
-<td width="50%" valign="top">
+**Notion Workers / MCP services**  
+Tools for structured workspace access, persistent context, and repeatable knowledge workflows.
 
-### Operational software
+## Research frontier
 
-StitchOS and TextileTrack concepts for textile, factory, and traceability workflows; retail operations and automation.
+These are ventures, architecture studies, or exploratory prototypes—not assertions of launched products.
 
-### Transaction architecture
-
-PAKKA research into escrow flows, transaction lifecycles, and settlement design.
-
-### Research & optimization
-
-Procurement intelligence, constrained optimization workflows, and renewable-energy project research.
-
-</td>
-</tr>
-</table>
+| Workstream | Focus | Stage described in source material |
+|---|---|---|
+| **IORI AI Pocket Lab** | Local-first mobile AI, Android control plane, rootless Linux, and modular hardware interfaces | Blueprint / proposed phases |
+| **PAKKA** | Programmable transaction trust, escrow workflows, evidence, disputes, ledger, and settlement orchestration | Discovery / regulatory validation |
+| **StitchOS** | Software and IoT concepts for garment-factory operations | Product concept / architecture |
+| **TextileTrack** | Traceability and tracking for textile workflows | Product concept |
+| **Procurement intelligence** | Tender research, structured data, and decision support | Research / tooling |
+| **Renewable energy** | Eco-solar project exploration and system planning | Research |
 
 ## Engineering practice
 
-| I work on | How I approach it |
+I prefer engineering that can explain itself.
+
+| Concern | Default approach |
 |---|---|
-| **Product systems** | Applications, data models, and operational workflows |
-| **Integration** | APIs, devices, local services, and automation |
-| **AI systems** | Agents, tool interfaces, retrieval, and decision support |
-| **Reliability** | Explicit contracts, safe defaults, tests, and observable failures |
+| **Correctness** | Explicit contracts, typed boundaries, deterministic state transitions |
+| **Security** | Least privilege, fail-closed behavior, scoped capabilities |
+| **Data** | Schema-first design, PostgreSQL, SQLite, auditable changes |
+| **Reliability** | Idempotency, bounded retries, observable failures, recovery plans |
+| **Delivery** | Small changes, reproducible checks, verification against observed state |
 
-**Core tools**
+### Tools by domain
 
-TypeScript · Python · Dart · Swift · Rust  
-React · Next.js · Flutter · FastAPI  
+**Application engineering**  
+TypeScript · Python · Dart · Swift · React · Next.js · Flutter · FastAPI
+
+**Data and infrastructure**  
 PostgreSQL · Supabase · SQLite · Docker · GitHub Actions
 
-## Principles
+**Agent and integration systems**  
+MCP · retrieval · browser automation · API integration · workflow orchestration
 
-- Correctness before cleverness.
-- Security and user control by default.
-- Separate verified behavior from inference and experiment.
-- Prefer systems that can be tested, understood, and maintained.
+**Device and systems work**  
+macOS · Android · ADB · scrcpy · Linux · local inference experiments
 
 ---
 
 <div align="center">
-<sub>Build · Automate · Integrate · Operate</sub><br/>
-<a href="https://github.com/saaedimam">GitHub ↗</a>
+
+**Build with intent. Connect the layers. Verify the result.**
+
+[GitHub](https://github.com/saaedimam)
+
+<sub>SYSTEMS ATLAS · A living map of public work, private engineering, and open research.</sub>
+
 </div>
