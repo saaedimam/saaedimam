@@ -90,13 +90,15 @@ Understand the problem → model boundaries and data → build small components 
 
 TypeScript · Python · Dart · Swift · SQL · React · Next.js · Flutter · FastAPI · PostgreSQL · Supabase · SQLite · Docker · MCP · ADB · scrcpy · Linux
 
-## Visual system
+## Visual design systems
 
-The profile uses an editorial cartography language: paper and ocean surfaces, copper signals, measured typography, and original nautical linework.
+The profile uses **Systems Atlas**: editorial cartography, warm paper, deep ocean surfaces, and a restrained copper signal.
 
-<img src="assets/visual-system-board.svg" width="100%" alt="Systems Atlas visual system specimen showing its paper and ocean palette, copper accent, editorial typography, twelve-column layout, and spacing scale." />
+<img src="assets/visual-system-board.svg" width="100%" alt="Systems Atlas specimen showing the portfolio palette, editorial typography, grid, and spacing scale." />
 
-The full visual rules, tokens, component patterns, motion limits, asset policy, and validation checklist live in [DESIGN_SYSTEM.md](DESIGN_SYSTEM.md).
+BRAVIA NEXUS PRIME has its own **cinematic launcher theme**—midnight navy, sunset gold/amber focus, cyan edge light, dark translucent controls, and a 16:9 TV-first layout. It is documented separately so the launcher palette does not leak into the portfolio.
+
+See [DESIGN_SYSTEM.md](DESIGN_SYSTEM.md) for the complete token set, reference-image mapping, layout and focus rules, motion guidance, accessibility criteria, asset governance, and validation checklist. The [BRAVIA launcher section](DESIGN_SYSTEM.md#2-reference-composition) maps the Library reference image to the interface specification.
 
 ---
 
