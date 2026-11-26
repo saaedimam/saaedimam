@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="640" viewBox="0 0 1320 640" role="img" aria-labelledby="title desc">
+  <title id="title">Systems Atlas — Saaed Imam</title>
+  <desc id="desc">An editorial systems map. Intelligence and memory feed orchestration and verification, which connect application systems and device interfaces to operational domains. Research surrounds the central engineering layers.</desc>
+  <defs>
+    <style>
+      .serif{font-family:Georgia,'Times New Roman',serif}
+      .sans{font-family:Arial,Helvetica,sans-serif}
+      .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+      .ink{fill:#182720}
+      .muted{fill:#59685f}
+      .paper{fill:#f2f0e8}
+      .rule{stroke:#b9c0b5;stroke-width:1}
+      .route{fill:none;stroke:#48695c;stroke-width:2}
+      .route2{fill:none;stroke:#a66b40;stroke-width:1.8;stroke-dasharray:5 6}
+      .node{fill:#e7e6dc;stroke:#657d6b;stroke-width:1.5}
+      .nodeDark{fill:#20382e;stroke:#20382e;stroke-width:1.5}
+      .num{font-size:13px;letter-spacing:1.5px;fill:#f2f0e8}
+      .small{font-size:14px;letter-spacing:.4px}
+      .label{font-size:16px;font-weight:700;letter-spacing:.2px}
+      .tiny{font-size:12px;letter-spacing:1px}
+    </style>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0 0L6 3L0 6" fill="none" stroke="#48695c" stroke-width="1.1"/>
+    </marker>
+    <marker id="arrowCopper" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0 0L6 3L0 6" fill="none" stroke="#a66b40" stroke-width="1.1"/>
+    </marker>
+  </defs>
+
+  <rect width="1320" height="640" rx="8" fill="#f2f0e8"/>
+  <rect x="18" y="18" width="1284" height="604" rx="4" fill="none" stroke="#a9b3a7" stroke-width="1"/>
+  <path d="M42 91H1278M42 559H1278" class="rule"/>
+  <path d="M42 93h36" stroke="#a66b40" stroke-width="4"/>
+  <text x="42" y="54" class="mono tiny" fill="#a66b40">FIELD NOTE / 001</text>
+  <text x="42" y="79" class="serif ink" font-size="29">A map of connected systems</text>
+  <text x="1278" y="58" class="mono tiny muted" text-anchor="end">INTELLIGENCE → EXECUTION → REAL-WORLD SYSTEMS</text>
+  <text x="1278" y="79" class="sans muted small" text-anchor="end">An evolving engineering practice</text>
+
+  <!-- Main system lanes -->
+  <text x="54" y="130" class="mono tiny muted">01 / THINK</text>
+  <text x="54" y="151" class="sans ink label">Intelligence</text>
+  <rect x="52" y="167" width="236" height="106" rx="4" class="node"/>
+  <text x="70" y="194" class="mono tiny" fill="#a66b40">INPUTS</text>
+  <text x="70" y="220" class="sans ink label">Models · memory</text>
+  <text x="70" y="245" class="sans muted small">Retrieval · context · forecasts</text>
+
+  <text x="348" y="130" class="mono tiny muted">02 / COORDINATE</text>
+  <text x="348" y="151" class="sans ink label">Orchestration</text>
+  <rect x="346" y="167" width="260" height="106" rx="4" class="nodeDark"/>
+  <text x="366" y="194" class="mono tiny" fill="#c8a178">CONTROL PLANE</text>
+  <text x="366" y="220" class="sans paper label">Agents · MCP · policy</text>
+  <text x="366" y="245" class="sans" font-size="14" fill="#d3ded2">Tool routing · execution · proof</text>
+
+  <text x="668" y="130" class="mono tiny muted">03 / BUILD</text>
+  <text x="668" y="151" class="sans ink label">Applications</text>
+  <rect x="666" y="167" width="260" height="106" rx="4" class="node"/>
+  <text x="686" y="194" class="mono tiny" fill="#a66b40">PRODUCT LAYER</text>
+  <text x="686" y="220" class="sans ink label">Apps · data · workflows</text>
+  <text x="686" y="245" class="sans muted small">POS · inventory · decision tools</text>
+
+  <text x="988" y="130" class="mono tiny muted">04 / CONNECT</text>
+  <text x="988" y="151" class="sans ink label">Interfaces</text>
+  <rect x="986" y="167" width="282" height="106" rx="4" class="node"/>
+  <text x="1006" y="194" class="mono tiny" fill="#a66b40">EDGE LAYER</text>
+  <text x="1006" y="220" class="sans ink label">Devices · browsers · APIs</text>
+  <text x="1006" y="245" class="sans muted small">macOS · Android · BRAVIA · web</text>
+
+  <!-- connecting arteries -->
+  <path d="M288 220H344" class="route" marker-end="url(#arrow)"/>
+  <path d="M606 220H664" class="route" marker-end="url(#arrow)"/>
+  <path d="M926 220H984" class="route" marker-end="url(#arrow)"/>
+
+  <!-- verification loop -->
+  <path d="M478 273V321H796V273" class="route2" marker-end="url(#arrowCopper)"/>
+  <rect x="542" y="300" width="190" height="42" rx="21" fill="#f2f0e8" stroke="#b98254" stroke-width="1.2"/>
+  <text x="637" y="317" class="mono tiny" text-anchor="middle" fill="#9a6239">VERIFY / RECOVER</text>
+  <text x="637" y="333" class="sans muted" font-size="12" text-anchor="middle">Evidence · audit · rollback</text>
+
+  <!-- operations foundation -->
+  <path d="M174 379H1145" class="rule"/>
+  <path d="M174 379V405M440 379V405M704 379V405M970 379V405M1145 379V405" class="rule"/>
+  <text x="54" y="407" class="mono tiny muted">05 / OPERATE</text>
+  <text x="54" y="432" class="sans ink label">Operational foundations</text>
+  <text x="54" y="455" class="sans muted small">The system stays useful when the environment is not ideal.</text>
+
+  <rect x="346" y="402" width="190" height="58" rx="3" fill="#e7e6dc" stroke="#9eaa9d"/>
+  <text x="441" y="425" class="sans ink label" text-anchor="middle">Reliability</text>
+  <text x="441" y="445" class="mono tiny muted" text-anchor="middle">FAILURE / RECOVERY</text>
+
+  <rect x="554" y="402" width="190" height="58" rx="3" fill="#e7e6dc" stroke="#9eaa9d"/>
+  <text x="649" y="425" class="sans ink label" text-anchor="middle">Data integrity</text>
+  <text x="649" y="445" class="mono tiny muted" text-anchor="middle">SCHEMA / LEDGER</text>
+
+  <rect x="762" y="402" width="190" height="58" rx="3" fill="#e7e6dc" stroke="#9eaa9d"/>
+  <text x="857" y="425" class="sans ink label" text-anchor="middle">Security</text>
+  <text x="857" y="445" class="mono tiny muted" text-anchor="middle">IDENTITY / POLICY</text>
+
+  <rect x="970" y="402" width="298" height="58" rx="3" fill="#e7e6dc" stroke="#9eaa9d"/>
+  <text x="1119" y="425" class="sans ink label" text-anchor="middle">Observability</text>
+  <text x="1119" y="445" class="mono tiny muted" text-anchor="middle">STATE / TRACE / PROOF</text>
+
+  <!-- lower portfolio map -->
+  <text x="54" y="501" class="mono tiny muted">PORTFOLIO TERRITORIES</text>
+  <path d="M52 516H1268" class="rule"/>
+  <circle cx="70" cy="539" r="4" fill="#48695c"/>
+  <text x="84" y="544" class="sans ink small">Public software</text>
+  <circle cx="332" cy="539" r="4" fill="#a66b40"/>
+  <text x="346" y="544" class="sans ink small">Private engineering systems</text>
+  <circle cx="694" cy="539" r="4" fill="#8c998e"/>
+  <text x="708" y="544" class="sans ink small">Ventures &amp; product concepts</text>
+  <circle cx="1055" cy="539" r="4" fill="#7a7e83"/>
+  <text x="1069" y="544" class="sans ink small">Research &amp; prototypes</text>
+
+  <text x="54" y="590" class="serif ink" font-size="20">One connected discipline.</text>
+  <text x="1268" y="588" class="mono tiny muted" text-anchor="end">MAP IS A MODEL OF THE WORK — NOT A CLAIM OF PRODUCT COMPLETION</text>
+</svg>
