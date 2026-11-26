@@ -1,44 +1,97 @@
-<!-- profile header -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/saaedimam/saaedimam/main/assets/profile-header.svg" alt="Saaed Imam — systems engineer, systems builder, applied AI" width="100%" />
-</p>
+<div align="center">
 
-<h1 align="center">Saaed Imam</h1>
-<p align="center">
-  <strong>Software Engineer · Systems Builder · Applied AI</strong><br />
-  Build · Automate · Integrate · Operate
-</p>
+# Saaed Imam
 
-I build practical software systems that solve real operational and engineering problems — from retail workflows and device tooling to AI-assisted automation.
+**Software Engineer · Systems Builder · Applied AI**
 
-## Focus areas
+I turn operational problems into software that is practical, testable, and maintainable.
 
-- Full-stack application development
-- Retail and operational systems
-- Embedded and device tooling
-- Applied AI and workflow automation
-- System design, reliability, and integration
+[Projects](#selected-work) · [Engineering focus](#engineering-focus) · [Stack](#tools-i-use) · [GitHub](https://github.com/saaedimam)
 
-## Selected projects
-
-| Project | What it does | Stack |
-|---|---|---|
-| [LuckyStorePOS](https://github.com/saaedimam/luckystorePOS) | Retail point-of-sale and inventory workflows for a multi-platform setup | TypeScript, React, Flutter, Supabase |
-| [BraviaHUD](https://github.com/saaedimam/BraviaHud) | macOS menu-bar tooling for Sony BRAVIA Android TV control and device workflows | Swift, ADB, scrcpy |
-| [FPL Skill](https://github.com/saaedimam/fpl-skill) | Read-oriented Fantasy Premier League analysis, forecasting, and optimization | Python |
-
-## Core stack
-
-`TypeScript` · `Python` · `Dart` · `Swift` · `React` · `Next.js` · `Flutter`  
-`FastAPI` · `PostgreSQL` · `Supabase` · `Docker` · `GitHub Actions` · `Linux`
-
-## Engineering principles
-
-**Correctness** · **Security** · **Determinism** · **Maintainability** · **Performance**
+</div>
 
 ---
 
-<p align="center">
-  <a href="https://github.com/saaedimam">GitHub</a> ·
-  <a href="https://saaedimam.vercel.app">Website</a>
-</p>
+## Selected work
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### [LuckyStorePOS](https://github.com/saaedimam/luckystorePOS)
+
+A retail POS and inventory system shaped around day-to-day shop operations in Bangladesh.
+
+**Focus**
+- Sales and inventory workflows
+- Offline-capable mobile experience
+- Web admin and store operations
+
+**Built with**  
+React · TypeScript · Flutter · Supabase
+
+</td>
+<td width="33%" valign="top">
+
+### [BraviaHUD](https://github.com/saaedimam/BraviaHud)
+
+A macOS menu-bar tool for controlling and working with Sony BRAVIA Android TVs.
+
+**Focus**
+- Remote control over ADB / IRCC
+- Screen mirroring workflows
+- Device utilities and file transfer
+
+**Built with**  
+Swift · ADB · scrcpy · ffmpeg
+
+</td>
+<td width="33%" valign="top">
+
+### [FPL Skill](https://github.com/saaedimam/fpl-skill)
+
+A read-oriented Fantasy Premier League analysis toolkit for forecasting and constrained decision support.
+
+**Focus**
+- Probabilistic projections
+- Squad and transfer optimization
+- Fail-closed, read-only account boundary
+
+**Built with**  
+Python · MILP / CBC · CI
+
+</td>
+</tr>
+</table>
+
+## Engineering focus
+
+- **Product systems:** full-stack applications, data models, and operational workflows
+- **Integration:** APIs, devices, local services, and automation
+- **Reliability:** explicit contracts, tests, failure handling, and safe defaults
+- **Applied AI:** useful decision support with clear evidence boundaries
+
+## Tools I use
+
+**Languages**  
+TypeScript · Python · Dart · Swift
+
+**Application development**  
+React · Next.js · Flutter · FastAPI
+
+**Data & infrastructure**  
+PostgreSQL · Supabase · SQLite · Docker · GitHub Actions
+
+## How I work
+
+Correctness before cleverness.  
+Security and user control by default.  
+Deterministic behavior, observable failures, and maintainable systems.
+
+---
+
+<div align="center">
+
+[GitHub](https://github.com/saaedimam) · [Website](https://saaedimam.vercel.app)
+
+</div>
