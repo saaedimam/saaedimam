@@ -32,7 +32,7 @@ The work crosses four connected layers: intelligence and orchestration, applicat
 
 An original nautical direction for a custom Sony BRAVIA home-screen concept: focused app access, D-pad navigation, and device-control entry points.
 
-<img src="assets/bravia-grand-line-concept.svg" width="100%" alt="BRAVIA NEXUS PRIME anime edition launcher concept art, with nautical hero artwork, a D-pad navigation rail, seven app positions and a lower Inputs, Network, Display and Power strip. This is concept artwork, not a television screenshot." />
+<img src="assets/DCA33BAE-37BB-40AB-98E4-9E89AA62F0A0.png" width="100%" alt="BRAVIA NEXUS PRIME One Piece launcher concept featuring the Straw Hat Jolly Roger, sunset ocean, app tiles, navigation rail and utility strip. Concept artwork, not a television screenshot." />
 
 **Current debug implementation**
 - Native Android TV launcher structure using Leanback; HOME intent is present in the manifest.
