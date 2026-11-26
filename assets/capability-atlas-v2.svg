@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="910" viewBox="0 0 760 910" role="img" aria-labelledby="title desc">
+<title id="title">Saaed Imam — Animated capability map</title>
+<desc id="desc">A mobile-readable six-domain capability map: AI and agent systems, product engineering, automation and workflows, device integration, data and optimization, and security and reliability. Evidence labels separate public builds, private prototypes, and cross-cutting engineering practices. Six cards pulse in sequence and a signal travels along the footer rail.</desc>
+<rect width="760" height="910" rx="12" fill="#f3f0e7"/>
+<rect x="14" y="14" width="732" height="882" rx="8" fill="none" stroke="#c5c8bb" stroke-width="1.5"/>
+<text x="38" y="49" font-family="monospace" font-size="12" letter-spacing="1.1" fill="#315d49">SAAED IMAM / SYSTEMS FIELD GUIDE</text>
+<text x="722" y="49" text-anchor="end" font-family="monospace" font-size="11" fill="#68776d">2026</text>
+<path d="M38 68H722" stroke="#c5c8bb" stroke-width="1.5"/>
+<text x="38" y="128" font-family="Georgia,serif" font-size="38" fill="#172920">What I can build.</text>
+<text x="40" y="164" font-family="Arial,sans-serif" font-size="17" fill="#68776d">Six connected domains. Proof and project stage are labelled.</text>
+
+<!-- Card 01 -->
+<g>
+ <rect x="36" y="198" width="332" height="154" rx="9" fill="#faf8f1" stroke="#9ba99b" stroke-width="1.6">
+  <animate attributeName="stroke-width" values="1.6;3.8;1.6" dur="9s" begin="0s" repeatCount="indefinite"/>
+  <animate attributeName="stroke" values="#9ba99b;#b9754b;#9ba99b" dur="9s" begin="0s" repeatCount="indefinite"/>
+ </rect>
+ <text x="58" y="228" font-family="monospace" font-size="12" letter-spacing="1" fill="#b9754b">01 / INTELLIGENCE</text>
+ <text x="58" y="270" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#172920">AI / agent systems</text>
+ <text x="58" y="302" font-family="Arial,sans-serif" font-size="18" fill="#68776d">Memory · models · MCP</text>
+ <text x="58" y="332" font-family="monospace" font-size="12" fill="#9a6239">PRIVATE / PROTOTYPES</text>
+ <circle cx="336" cy="228" r="5" fill="#315d49"><animate attributeName="r" values="4;8;4" dur="2.4s" begin="0s" repeatCount="indefinite"/></circle>
+</g>
+
+<!-- Card 02 -->
+<g>
+ <rect x="392" y="198" width="332" height="154" rx="9" fill="#faf8f1" stroke="#9ba99b" stroke-width="1.6">
+  <animate attributeName="stroke-width" values="1.6;3.8;1.6" dur="9s" begin="1.5s" repeatCount="indefinite"/>
+  <animate attributeName="stroke" values="#9ba99b;#b9754b;#9ba99b" dur="9s" begin="1.5s" repeatCount="indefinite"/>
+ </rect>
+ <text x="414" y="228" font-family="monospace" font-size="12" letter-spacing="1" fill="#b9754b">02 / APPLICATIONS</text>
+ <text x="414" y="270" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#172920">Product engineering</text>
+ <text x="414" y="302" font-family="Arial,sans-serif" font-size="18" fill="#68776d">Web · mobile · APIs · POS</text>
+ <text x="414" y="332" font-family="monospace" font-size="12" fill="#315d49">PUBLIC / LUCKYSTOREPOS</text>
+ <circle cx="692" cy="228" r="5" fill="#315d49"><animate attributeName="r" values="4;8;4" dur="2.4s" begin="1.5s" repeatCount="indefinite"/></circle>
+</g>
+
+<!-- Card 03 -->
+<g>
+ <rect x="36" y="374" width="332" height="154" rx="9" fill="#faf8f1" stroke="#9ba99b" stroke-width="1.6">
+  <animate attributeName="stroke-width" values="1.6;3.8;1.6" dur="9s" begin="3s" repeatCount="indefinite"/>
+  <animate attributeName="stroke" values="#9ba99b;#b9754b;#9ba99b" dur="9s" begin="3s" repeatCount="indefinite"/>
+ </rect>
+ <text x="58" y="404" font-family="monospace" font-size="12" letter-spacing="1" fill="#b9754b">03 / ORCHESTRATION</text>
+ <text x="58" y="446" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#172920">Automation &amp; workflows</text>
+ <text x="58" y="478" font-family="Arial,sans-serif" font-size="18" fill="#68776d">Browser · API · tool routing</text>
+ <text x="58" y="508" font-family="monospace" font-size="12" fill="#9a6239">PRIVATE / INTEGRATION WORK</text>
+ <circle cx="336" cy="404" r="5" fill="#315d49"><animate attributeName="r" values="4;8;4" dur="2.4s" begin="3s" repeatCount="indefinite"/></circle>
+</g>
+
+<!-- Card 04 -->
+<g>
+ <rect x="392" y="374" width="332" height="154" rx="9" fill="#faf8f1" stroke="#9ba99b" stroke-width="1.6">
+  <animate attributeName="stroke-width" values="1.6;3.8;1.6" dur="9s" begin="4.5s" repeatCount="indefinite"/>
+  <animate attributeName="stroke" values="#9ba99b;#b9754b;#9ba99b" dur="9s" begin="4.5s" repeatCount="indefinite"/>
+ </rect>
+ <text x="414" y="404" font-family="monospace" font-size="12" letter-spacing="1" fill="#b9754b">04 / DEVICE INTERFACES</text>
+ <text x="414" y="446" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#172920">Device integration</text>
+ <text x="414" y="478" font-family="Arial,sans-serif" font-size="18" fill="#68776d">macOS · Android · ADB · TVs</text>
+ <text x="414" y="508" font-family="monospace" font-size="12" fill="#315d49">PUBLIC / BRAVIAHUD</text>
+ <circle cx="692" cy="404" r="5" fill="#315d49"><animate attributeName="r" values="4;8;4" dur="2.4s" begin="4.5s" repeatCount="indefinite"/></circle>
+</g>
+
+<!-- Card 05 -->
+<g>
+ <rect x="36" y="550" width="332" height="154" rx="9" fill="#faf8f1" stroke="#9ba99b" stroke-width="1.6">
+  <animate attributeName="stroke-width" values="1.6;3.8;1.6" dur="9s" begin="6s" repeatCount="indefinite"/>
+  <animate attributeName="stroke" values="#9ba99b;#b9754b;#9ba99b" dur="9s" begin="6s" repeatCount="indefinite"/>
+ </rect>
+ <text x="58" y="580" font-family="monospace" font-size="12" letter-spacing="1" fill="#b9754b">05 / DECISION SYSTEMS</text>
+ <text x="58" y="622" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#172920">Data &amp; optimization</text>
+ <text x="58" y="654" font-family="Arial,sans-serif" font-size="18" fill="#68776d">Forecasts · probability · MILP</text>
+ <text x="58" y="684" font-family="monospace" font-size="12" fill="#315d49">PUBLIC / FPL SKILL</text>
+ <circle cx="336" cy="580" r="5" fill="#315d49"><animate attributeName="r" values="4;8;4" dur="2.4s" begin="6s" repeatCount="indefinite"/></circle>
+</g>
+
+<!-- Card 06 -->
+<g>
+ <rect x="392" y="550" width="332" height="154" rx="9" fill="#faf8f1" stroke="#9ba99b" stroke-width="1.6">
+  <animate attributeName="stroke-width" values="1.6;3.8;1.6" dur="9s" begin="7.5s" repeatCount="indefinite"/>
+  <animate attributeName="stroke" values="#9ba99b;#b9754b;#9ba99b" dur="9s" begin="7.5s" repeatCount="indefinite"/>
+ </rect>
+ <text x="414" y="580" font-family="monospace" font-size="12" letter-spacing="1" fill="#b9754b">06 / TRUST &amp; OPERATIONS</text>
+ <text x="414" y="622" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#172920">Security &amp; reliability</text>
+ <text x="414" y="654" font-family="Arial,sans-serif" font-size="18" fill="#68776d">Access · audit · tests · recovery</text>
+ <text x="414" y="684" font-family="monospace" font-size="12" fill="#9a6239">CROSS-CUTTING / PROTOTYPES</text>
+ <circle cx="692" cy="580" r="5" fill="#315d49"><animate attributeName="r" values="4;8;4" dur="2.4s" begin="7.5s" repeatCount="indefinite"/></circle>
+</g>
+
+<path d="M38 754H722" stroke="#c5c8bb" stroke-width="1.5"/>
+<text x="38" y="787" font-family="monospace" font-size="12" letter-spacing=".6" fill="#68776d">PROOF STATES</text>
+<circle cx="43" cy="823" r="5" fill="#315d49"/><text x="58" y="828" font-family="Arial,sans-serif" font-size="17" fill="#172920">Public builds</text>
+<circle cx="275" cy="823" r="5" fill="#b9754b"/><text x="290" y="828" font-family="Arial,sans-serif" font-size="17" fill="#172920">Private prototypes</text>
+<circle cx="535" cy="823" r="5" fill="#8b988d"/><text x="550" y="828" font-family="Arial,sans-serif" font-size="17" fill="#172920">Research</text>
+<path d="M38 864H722" stroke="#c5c8bb" stroke-width="2"/>
+<circle cx="38" cy="864" r="6" fill="#b9754b">
+ <animate attributeName="cx" values="38;722;38" dur="9s" repeatCount="indefinite"/>
+ <animate attributeName="r" values="4;8;4" dur="1.5s" repeatCount="indefinite"/>
+</circle>
+<text x="38" y="886" font-family="monospace" font-size="10" letter-spacing=".7" fill="#315d49">ONE CONNECTED ENGINEERING PRACTICE</text>
+<text x="722" y="886" text-anchor="end" font-family="monospace" font-size="10" letter-spacing=".7" fill="#68776d">INPUT → BUILD → VERIFY</text>
+</svg>

@@ -8,7 +8,7 @@
 
 I design and build software that connects intelligent workflows, real products, devices, and the operations around them.
 
-<img src="assets/capability-atlas-live.svg" alt="Animated capability atlas showing six areas: AI and agent systems, product engineering, automation and integration, device and edge systems, data and optimization, and security and reliability. Public builds, private prototypes, and research concepts are labelled separately." width="100%" />
+<img src="assets/capability-atlas-v2.svg" alt="Animated capability atlas showing six areas: AI and agent systems, product engineering, automation and integration, device and edge systems, data and optimization, and security and reliability. Public builds, private prototypes, and research concepts are labelled separately." width="100%" />
 
 **AI systems · Full-stack applications · Automation · Device integration · Decision systems**
 
@@ -83,7 +83,7 @@ These are private engineering systems and prototypes, not claims of fully shippe
 
 I move from problem definition to explicit boundaries, implementation, integration, and verification. A feature is not complete just because the happy path works.
 
-<img src="assets/engineering-loop-live.svg" alt="Animated engineering loop: understand, model, build, integrate, verify, and improve." width="100%" />
+<img src="assets/engineering-loop-v2.svg" alt="Animated engineering loop: understand, model, build, integrate, verify, and improve." width="100%" />
 
 ## Research and product concepts
 
