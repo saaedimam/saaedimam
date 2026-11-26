@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="920" viewBox="0 0 1440 920" role="img" aria-labelledby="title desc">
+<title id="title">Systems Atlas — visual language specimen</title>
+<desc id="desc">A design system specimen showing cartographic paper and ocean palettes, copper accent, editorial typography, a twelve-column grid, spacing scale, surface and shape language, and a single restrained route-motion motif.</desc>
+<defs>
+  <linearGradient id="ocean" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B1C26"/><stop offset=".58" stop-color="#122B38"/><stop offset="1" stop-color="#1C3D4A"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#315D49" stroke-opacity=".12" stroke-width="1"/></pattern>
+  <pattern id="micro" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".65" fill="#315D49" fill-opacity=".22"/></pattern>
+  <style>
+    .mono{font-family:'Geist Mono','SFMono-Regular',Consolas,monospace}
+    .sans{font-family:'Geist','Avenir Next','Segoe UI',sans-serif}
+    .serif{font-family:'Instrument Serif','Iowan Old Style','Palatino Linotype',serif}
+    .ink{fill:#172920}.muted{fill:#596B64}.paper{fill:#F6F3EA}.white{fill:#FFFCF5}
+    .copper{fill:#B9754B}.rule{stroke:#C8CEC3;stroke-width:1}
+    .label{font-size:12px;letter-spacing:2px}.small{font-size:14px}
+  </style>
+</defs>
+<rect width="1440" height="920" rx="18" fill="#F6F3EA"/>
+<rect x="16" y="16" width="1408" height="888" rx="12" fill="none" stroke="#C8CEC3"/>
+<rect x="16" y="16" width="1408" height="888" rx="12" fill="url(#grid)" opacity=".45"/>
+<text x="64" y="62" class="mono label" fill="#965A38">SYSTEMS ATLAS / VISUAL LANGUAGE</text>
+<text x="1376" y="62" class="mono label muted" text-anchor="end">FIELD SPECIMEN · 2026</text>
+<path d="M64 84H1376" class="rule"/>
+<text x="64" y="158" class="serif ink" font-size="74">The cartographer’s</text>
+<text x="64" y="230" class="serif ink" font-size="74">field manual.</text>
+<text x="66" y="270" class="sans muted" font-size="20">A warm paper system. Deep ocean structure. One copper signal.</text>
+<g transform="translate(1058 108)">
+ <circle r="118" fill="none" stroke="#B9754B" stroke-width="1.4" stroke-dasharray="3 9"/>
+ <circle r="94" fill="none" stroke="#315D49" stroke-opacity=".5"/>
+ <path d="M0 -105V105M-105 0H105M-74 -74L74 74M74 -74L-74 74" stroke="#315D49" stroke-opacity=".45"/>
+ <path d="M0 -78L14 0 0 78 -14 0Z" fill="#B9754B" fill-opacity=".85"/>
+ <circle r="8" fill="#172920"/>
+ <text x="0" y="-135" class="mono label" fill="#965A38" text-anchor="middle">NORTH / SIGNAL</text>
+</g>
+
+<!-- palette -->
+<text x="64" y="344" class="mono label" fill="#965A38">COLOR / MATERIAL REGISTER</text>
+<g transform="translate(64 366)">
+  <rect width="226" height="128" rx="10" fill="#0B1C26"/><text x="18" y="28" class="mono small" fill="#E7B96D">OCEAN 950</text><text x="18" y="104" class="mono small" fill="#FFFCF5">#0B1C26</text><text x="18" y="122" class="sans" font-size="11" fill="#C8CEC3">Deep focus surface</text>
+  <rect x="242" width="226" height="128" rx="10" fill="#122B38"/><text x="260" y="28" class="mono small" fill="#E7B96D">OCEAN 900</text><text x="260" y="104" class="mono small" fill="#FFFCF5">#122B38</text><text x="260" y="122" class="sans" font-size="11" fill="#C8CEC3">Secondary depth</text>
+  <rect x="484" width="226" height="128" rx="10" fill="#F6F3EA" stroke="#C8CEC3"/><text x="502" y="28" class="mono small" fill="#965A38">PAPER 50</text><text x="502" y="104" class="mono small" fill="#172920">#F6F3EA</text><text x="502" y="122" class="sans" font-size="11" fill="#596B64">Reading canvas</text>
+  <rect x="726" width="226" height="128" rx="10" fill="#FFFCF5" stroke="#C8CEC3"/><text x="744" y="28" class="mono small" fill="#965A38">SURFACE</text><text x="744" y="104" class="mono small" fill="#172920">#FFFCF5</text><text x="744" y="122" class="sans" font-size="11" fill="#596B64">Content plate</text>
+  <rect x="968" width="152" height="128" rx="10" fill="#B9754B"/><text x="986" y="28" class="mono small" fill="#FFF8F0">COPPER</text><text x="986" y="104" class="mono small" fill="#FFF8F0">#B9754B</text><text x="986" y="122" class="sans" font-size="11" fill="#FFF8F0">Single accent</text>
+  <rect x="1136" width="176" height="128" rx="10" fill="#315D49"/><text x="1154" y="28" class="mono small" fill="#FFFCF5">SEA GLASS</text><text x="1154" y="104" class="mono small" fill="#FFFCF5">#315D49</text><text x="1154" y="122" class="sans" font-size="11" fill="#FFFCF5">Evidence marker</text>
+</g>
+
+<!-- type specimen -->
+<text x="64" y="550" class="mono label" fill="#965A38">TYPE / THREE VOICES</text>
+<rect x="64" y="572" width="650" height="264" rx="12" fill="#FFFCF5" stroke="#C8CEC3"/>
+<text x="90" y="612" class="mono label" fill="#965A38">DISPLAY / INSTRUMENT SERIF</text>
+<text x="90" y="684" class="serif ink" font-size="60">Chart a course.</text>
+<text x="90" y="729" class="sans ink" font-size="22">BODY / GEIST — Software, intelligent systems,</text>
+<text x="90" y="758" class="sans ink" font-size="22">and devices, connected with intent.</text>
+<text x="90" y="802" class="mono small" fill="#596B64">LABEL / GEIST MONO — SYSTEMS · PROOF · ROUTE</text>
+
+<!-- layout specimen -->
+<text x="760" y="550" class="mono label" fill="#965A38">LAYOUT / EDITORIAL GRID</text>
+<rect x="760" y="572" width="616" height="264" rx="12" fill="#FFFCF5" stroke="#C8CEC3"/>
+<g transform="translate(790 598)">
+  <rect width="556" height="208" fill="url(#micro)"/>
+  <g stroke="#C8CEC3" stroke-width="1" stroke-dasharray="3 5">
+    <path d="M46 0V208M92 0V208M138 0V208M184 0V208M230 0V208M276 0V208M322 0V208M368 0V208M414 0V208M460 0V208M506 0V208"/>
+  </g>
+  <rect x="8" y="16" width="332" height="116" rx="5" fill="#122B38"/>
+  <rect x="356" y="16" width="192" height="52" rx="5" fill="#EEEADF" stroke="#C8CEC3"/>
+  <rect x="356" y="80" width="192" height="52" rx="5" fill="#EEEADF" stroke="#C8CEC3"/>
+  <path d="M8 156H548" stroke="#B9754B" stroke-width="2"/>
+  <text x="8" y="188" class="mono" font-size="11" fill="#596B64">12 COLUMNS · 32 PX GUTTER · 1 CLEAR FOCAL PLATE</text>
+</g>
+
+<!-- spacing and shape rails -->
+<text x="64" y="872" class="mono label" fill="#965A38">SPACING</text>
+<g transform="translate(182 858)" fill="#315D49">
+  <rect x="0" y="0" width="4" height="8"/><rect x="36" y="0" width="8" height="8"/><rect x="84" y="0" width="12" height="8"/><rect x="144" y="0" width="16" height="8"/><rect x="216" y="0" width="24" height="8"/><rect x="312" y="0" width="32" height="8"/><rect x="432" y="0" width="48" height="8"/><rect x="576" y="0" width="64" height="8"/>
+  <text x="0" y="28" class="mono" font-size="10" fill="#596B64">4</text><text x="36" y="28" class="mono" font-size="10" fill="#596B64">8</text><text x="84" y="28" class="mono" font-size="10" fill="#596B64">12</text><text x="144" y="28" class="mono" font-size="10" fill="#596B64">16</text><text x="216" y="28" class="mono" font-size="10" fill="#596B64">24</text><text x="312" y="28" class="mono" font-size="10" fill="#596B64">32</text><text x="432" y="28" class="mono" font-size="10" fill="#596B64">48</text><text x="576" y="28" class="mono" font-size="10" fill="#596B64">64</text>
+</g>
+</svg>
