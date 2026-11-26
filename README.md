@@ -1,6 +1,6 @@
 <!-- profile header -->
 <p align="center">
-  <img src="assets/profile-header.png" alt="Saaed Imam — systems engineer, systems builder, applied AI" width="100%" />
+  <img src="https://raw.githubusercontent.com/saaedimam/saaedimam/main/assets/profile-header.png" alt="Saaed Imam — systems engineer, systems builder, applied AI" width="100%" />
 </p>
 
 <h1 align="center">Saaed Imam</h1>
