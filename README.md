@@ -2,13 +2,13 @@
 
 <div align="center">
 
-# !or! Nexus
+# Saaed Imam
 
 ### Systems engineering · AI infrastructure · Product engineering
 
-I build software that connects intelligent workflows, applications, and devices.
+I build software that connects intelligent workflows, applications, and devices—then verify that it behaves as intended.
 
-<img src="assets/profile-header.png" width="100%" alt="Cinematic One Piece-inspired personal header with the Straw Hat Jolly Roger, sunset ocean, ship, and systems-engineering identity." />
+<img src="assets/profile-header.png" width="100%" alt="Cinematic Straw Hat Jolly Roger at sunset over the sea." />
 
 **AI systems / Product engineering / Automation / Device integration / Decision systems**
 
@@ -16,25 +16,21 @@ I build software that connects intelligent workflows, applications, and devices.
 
 ---
 
-## What the work connects
+## Systems atlas
 
-The work crosses four connected layers: intelligence and orchestration, application software, device interfaces, and operational foundations. The common thread is making systems useful, bounded, and verifiable.
+The work spans four connected layers: intelligence and orchestration, application software, device interfaces, and operational foundations. The common thread is making systems useful, bounded, and verifiable.
 
-<img src="assets/systems-atlas.svg" width="100%" alt="Systems topology diagram showing intelligence and memory feeding orchestration and verification, then applications and device interfaces, supported by reliability, data integrity, security, and observability." />
+<img src="assets/systems-atlas.svg" width="100%" alt="Systems topology: intelligence and memory feed orchestration and verification, then applications and device interfaces, supported by reliability, data integrity, security, and observability." />
 
-## Capability map
+## Featured build
 
-<img src="assets/capability-atlas-v2.svg" width="100%" alt="Six capability areas: AI and agent systems, product engineering, automation and workflows, device integration, data and optimization, and security and reliability. Each area is labelled with its actual public or private evidence stage." />
+### BRAVIA NEXUS PRIME — Android TV launcher concept
 
-## Featured build — BRAVIA NEXUS PRIME
+A nautical One Piece-inspired direction for a custom Sony BRAVIA home screen: focused app access, D-pad navigation, and device-control entry points.
 
-**One Piece-inspired ANIME EDITION / Android TV launcher**
+<img src="assets/DCA33BAE-37BB-40AB-98E4-9E89AA62F0A0.png" width="100%" alt="BRAVIA NEXUS PRIME launcher concept artwork featuring the Straw Hat Jolly Roger, sunset ocean, app tiles, navigation rail, and utility strip. Concept art, not a television screenshot." />
 
-An original nautical direction for a custom Sony BRAVIA home-screen concept: focused app access, D-pad navigation, and device-control entry points.
-
-<img src="assets/DCA33BAE-37BB-40AB-98E4-9E89AA62F0A0.png" width="100%" alt="BRAVIA NEXUS PRIME One Piece launcher concept featuring the Straw Hat Jolly Roger, sunset ocean, app tiles, navigation rail and utility strip. Concept artwork, not a television screenshot." />
-
-**Current debug implementation**
+**Implementation status**
 - Native Android TV launcher structure using Leanback; HOME intent is present in the manifest.
 - Custom Canvas UI with BRAVIA / NEXUS PRIME / ANIME EDITION identity, navigation header, left rail, and featured area.
 - Seven app positions: Netflix, YouTube, Disney+, Crunchyroll, Prime Video, VLC, and Spotify. PackageManager checks availability before launch.
@@ -47,29 +43,21 @@ An original nautical direction for a custom Sony BRAVIA home-screen concept: foc
 - Physical remote navigation, overscan/clipping, and final visual comparison remain unverified.
 - The installed TV APK was not byte-identical to the latest local build in the saved comparison. This is not presented as release-ready.
 
-Related public work: [BraviaHUD — macOS BRAVIA control and integration tools](https://github.com/saaedimam/BraviaHud).
+Related: [BraviaHUD](https://github.com/saaedimam/BraviaHud) — macOS BRAVIA control and integration tools.
 
 ## Selected public builds
 
-### [LuckyStorePOS](https://github.com/saaedimam/luckystorePOS)
-
-Point-of-sale and inventory software with a Flutter mobile app, local SQLite/Drift storage, background sync, React/TypeScript web administration, and Supabase/PostgreSQL services.
-
-### [BraviaHUD](https://github.com/saaedimam/BraviaHud)
-
-A macOS menu-bar utility for Sony BRAVIA Android TVs: ADB and IRCC remote control, screen mirroring, file transfer, keyboard passthrough, and clipboard workflows.
-
-### [FPL Skill](https://github.com/saaedimam/fpl-skill)
-
-A read-oriented Python toolkit for FPL analysis, player-point probability distributions, constrained squad optimization, historical replay, and calibration. Account writes fail closed before transmission.
+| Project | What it does |
+|---|---|
+| [LuckyStorePOS](https://github.com/saaedimam/luckystorePOS) | POS and inventory: Flutter, SQLite/Drift, background sync, React/TypeScript administration, and Supabase/PostgreSQL services. |
+| [BraviaHUD](https://github.com/saaedimam/BraviaHud) | macOS menu-bar utility for Sony BRAVIA Android TVs: ADB and IRCC control, screen mirroring, file transfer, keyboard passthrough, and clipboard workflows. |
+| [FPL Skill](https://github.com/saaedimam/fpl-skill) | Read-oriented Python toolkit for FPL analysis, player-point distributions, constrained squad optimization, historical replay, and calibration. Account writes fail closed before transmission. |
 
 ## Private engineering systems
 
-**NEXUS PRIME / APEX** — Private operating and execution architecture for durable context, bounded capabilities, approvals, evidence, verification, and recovery.
-
-**OmniRoute** — MCP gateway and model-routing environment.
-
-**NEXUS PROOF** — MVP prototype for signed action authorization and evidence at the execution boundary; production trust integrations remain separate work.
+- **NEXUS PRIME / APEX** — Private operating and execution architecture for durable context, bounded capabilities, approvals, evidence, verification, and recovery.
+- **OmniRoute** — MCP gateway and model-routing environment.
+- **NEXUS PROOF** — MVP prototype for signed action authorization and evidence at the execution boundary; production trust integrations remain separate work.
 
 ## Research and product concepts
 
@@ -82,23 +70,19 @@ A read-oriented Python toolkit for FPL analysis, player-point probability distri
 
 ## Engineering practice
 
-Understand the problem → model boundaries and data → build small components → integrate → verify → improve.
+**Understand → Model → Build → Integrate → Verify → Improve**
 
-<img src="assets/engineering-loop-v2.svg" width="100%" alt="Six-stage engineering loop: understand, model, build, integrate, verify, improve. Each stage is explicitly labelled." />
+<img src="assets/engineering-loop-v2.svg" width="100%" alt="Six-stage engineering loop: understand, model, build, integrate, verify, improve." />
 
 **Working stack**
 
 TypeScript · Python · Dart · Swift · SQL · React · Next.js · Flutter · FastAPI · PostgreSQL · Supabase · SQLite · Docker · MCP · ADB · scrcpy · Linux
 
-## Visual design systems
+## Design system
 
-The profile uses **Systems Atlas**: editorial cartography, warm paper, deep ocean surfaces, and a restrained copper signal.
+The portfolio uses **Systems Atlas**: editorial cartography, warm paper, deep-ocean surfaces, and a restrained copper signal. The BRAVIA launcher has a separate cinematic theme—midnight navy, sunset gold/amber focus, cyan edge light, and a 16:9 TV-first layout.
 
-<img src="assets/visual-system-board.svg" width="100%" alt="Systems Atlas specimen showing the portfolio palette, editorial typography, grid, and spacing scale." />
-
-BRAVIA NEXUS PRIME has its own **cinematic launcher theme**—midnight navy, sunset gold/amber focus, cyan edge light, dark translucent controls, and a 16:9 TV-first layout. It is documented separately so the launcher palette does not leak into the portfolio.
-
-See [DESIGN_SYSTEM.md](DESIGN_SYSTEM.md) for the complete token set, reference-image mapping, layout and focus rules, motion guidance, accessibility criteria, asset governance, and validation checklist. The [BRAVIA launcher section](DESIGN_SYSTEM.md#2-reference-composition) maps the Library reference image to the interface specification.
+See [DESIGN_SYSTEM.md](DESIGN_SYSTEM.md) for tokens, reference mapping, layout and focus rules, motion guidance, accessibility criteria, asset governance, and validation.
 
 ---
 
