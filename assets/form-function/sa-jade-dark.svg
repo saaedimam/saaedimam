@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 144" width="880" height="144" role="img" aria-labelledby="title desc">
+<title id="title">Form &amp; Function</title>
+<desc id="desc">Saaed Imam’s SA monogram centered on a measured drafting grid, with two jade registration points.</desc>
+<rect width="880" height="144" rx="8" fill="#161B20"/>
+<rect x=".5" y=".5" width="879" height="143" rx="7.5" fill="none" stroke="#36423F"/>
+<g fill="none" stroke="#34443F" stroke-width="1">
+  <path d="M24 23H856 M24 121H856 M24 72H856 M251 23V121 M629 23V121" />
+  <path d="M42 18v10m49-10v10m49-10v10m49-10v10m49-10v10 M642 18v10m49-10v10m49-10v10m49-10v10m49-10v10 M42 116v10m49-10v10m49-10v10m49-10v10m49-10v10 M642 116v10m49-10v10m49-10v10m49-10v10m49-10v10"/>
+  <path d="M24 47H251 M24 97H251 M629 47H856 M629 97H856" stroke-dasharray="2 5" opacity=".74"/>
+  <path d="M63 47H107L132 72H216 M665 72H750L775 97H817"/>
+</g>
+<rect x="342" y="10" width="196" height="124" rx="5" fill="#1D2827" stroke="#36423F"/>
+<g fill="none" stroke="#34443F" transform="translate(361 17)">
+  <path d="M0 12H158V99H0Z M0 55H158 M79 12V99 M0 12L158 99 M158 12L0 99" stroke-dasharray="2.25 4.5"/>
+  <circle cx="79" cy="56" r="45"/>
+</g>
+<g transform="translate(369 12) scale(0.91)" fill="none" stroke="#F0F2ED" stroke-width="9" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M69 21H34C14 21 13 53 34 53H54C77 53 77 92 54 92H13"/>
+  <path d="M74 108L111 22L148 108 M91 70H130"/>
+</g>
+<g fill="#88B6A5">
+  <rect x="129" y="69" width="6" height="6"/>
+  <rect x="772" y="94" width="6" height="6"/>
+  <rect x="500" y="103" width="7" height="7"/>
+</g>
+</svg>
