@@ -1,0 +1,62 @@
+name: Workprint Observatory
+on:
+  push:
+    branches: [main, design/workprint-observatory]
+    paths:
+      - 'scripts/atlas.mjs'
+      - 'scripts/observatory.mjs'
+      - '.github/workflows/observatory.yml'
+      - 'README.md'
+      - 'assets/observatory/**'
+      - 'assets/atlas/**'
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: workprint-observatory-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  review:
+    if: github.repository == 'saaedimam/saaedimam' && github.ref == 'refs/heads/design/workprint-observatory'
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Reproduce committed assets
+        run: |
+          node scripts/atlas.mjs --test
+          node scripts/observatory.mjs --test
+      - name: Collect real public metadata and regenerate
+        run: |
+          node scripts/atlas.mjs --refresh
+          node scripts/observatory.mjs --refresh
+          node scripts/atlas.mjs --test
+          node scripts/observatory.mjs --test
+  publish:
+    if: github.repository == 'saaedimam/saaedimam' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+      - name: Validate and regenerate from public sources
+        run: |
+          node scripts/atlas.mjs --test
+          node scripts/observatory.mjs --test
+          node scripts/atlas.mjs --refresh
+          node scripts/observatory.mjs --refresh
+          node scripts/atlas.mjs --test
+          node scripts/observatory.mjs --test
+      - name: Publish only generated assets
+        run: |
+          git add -- assets/atlas assets/observatory
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore: refresh public workprint observatory'
+          git push origin HEAD:main
