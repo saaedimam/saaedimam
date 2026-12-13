@@ -1,17 +1,29 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/workprint/dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/workprint/light.svg">
-  <img alt="Saaed Imam — Workprint. A visual archive of recent public Git revisions." src="assets/workprint/light.svg" width="640">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/atlas/dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/atlas/light.svg">
+  <img width="640" alt="Saaed Imam. Public work, in motion. Revision Atlas; full text evidence follows." src="assets/atlas/light.svg">
 </picture>
 
-Software for decisions, interfaces and connected devices.
+I build decision tools, digital products and interfaces for connected devices.
 
-**[Abusement Park](https://github.com/saaedimam/the-abusement-park)** · Matchday analytics and league history. [Live](https://the-abusement-park.pages.dev/)
+**[The Abusement Park](https://github.com/saaedimam/the-abusement-park)** · Matchday analytics & league history. [Live product](https://the-abusement-park.pages.dev/)
 
-**[FPL Skill](https://github.com/saaedimam/fpl-skill)** · Probabilistic forecasts and constrained optimization. [CI](https://github.com/saaedimam/fpl-skill/actions/workflows/ci.yml)
+**[FPL Skill](https://github.com/saaedimam/fpl-skill)** · Probabilistic forecasting & constrained optimization.
 
-**[BraviaHUD](https://github.com/saaedimam/BraviaHud)** · macOS remote for Sony BRAVIA TVs.
+**[BraviaHUD](https://github.com/saaedimam/BraviaHud)** · macOS device integration.
 
-**[LuckyStorePOS](https://github.com/saaedimam/luckystorePOS)** · Mobile-first storefront contribution. [Upstream contribution](https://github.com/fatalmonk/luckystorePOS/pull/184)
+**[LuckyStorePOS](https://github.com/saaedimam/luckystorePOS)** · Retail storefront contribution. [Upstream PR](https://github.com/fatalmonk/luckystorePOS/pull/184)
 
-<sub>[Revision evidence](assets/workprint/EVIDENCE.md) · [How Workprint works](WORKPRINT.md) · [All repositories](https://github.com/saaedimam?tab=repositories)</sub>
+<sub>[Exact-revision evidence](assets/atlas/EVIDENCE.md) · [How the atlas works](ATLAS.md) · [All repositories](https://github.com/saaedimam?tab=repositories)</sub>
+
+<details>
+<summary>Revision fingerprints</summary>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/workprint/dark.svg">
+  <img width="640" alt="Workprint SHA-derived revision fingerprints. Historical snapshot." src="assets/workprint/light.svg">
+</picture>
+
+[Historical fingerprint snapshot](assets/workprint/EVIDENCE.md)
+
+</details>
