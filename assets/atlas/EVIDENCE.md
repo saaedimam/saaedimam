@@ -1,6 +1,6 @@
 # Workprint Atlas — evidence
 
-Snapshot: 2026-12-13 UTC.
+Snapshot: 2026-12-14 UTC.
 
 Each lane displays the latest 12 returned default-branch revisions (or fewer); the 28-day strip shows only sampled commit dates. Blank days do not establish inactivity. Workflow results are push-triggered runs associated with the exact first sampled SHA, not a certification of project or deployment health. A missing run is not a failed build.
 
