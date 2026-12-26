@@ -32,7 +32,7 @@ No allowlisted root directories were returned.
 
 ## Public homepage response
 
-[The Abusement Park](https://the-abusement-park.pages.dev/): HTTP 200 at 2026-12-25T10:26:11.886Z.
+[The Abusement Park](https://the-abusement-park.pages.dev/): HTTP 200 at 2026-12-26T09:53:23.744Z.
 One GET request to the fixed public homepage, without following redirects. This does not verify functionality, uptime percentage, deployment revision or backend health.
 
 [Raw snapshot](snapshot.json) · [Release journal](RELEASES.md)
